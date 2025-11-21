@@ -3,7 +3,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.example</groupId>
-    <artifactId>demo</artifactId>
+    <artifactId>demo2</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <properties>
         <java.version>11</java.version>
@@ -27,6 +27,24 @@
             <scope>runtime</scope>
             <optional>true</optional>
         </dependency>
+        <!-- Spring Web Services (SOAP Support) -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web-services</artifactId>
+            <version>${spring-boot.version}</version>
+        </dependency>
+
+        <!-- JAXB Runtime for XML Binding (Required for Java 11+) -->
+        <dependency>
+            <groupId>org.glassfish.jaxb</groupId>
+            <artifactId>jaxb-runtime</artifactId>
+            <version>2.3.3</version>
+        </dependency>
+        <dependency>
+              <groupId>wsdl4j</groupId>
+              <artifactId>wsdl4j</artifactId>
+              <version>1.6.3</version>
+          </dependency>
     </dependencies>
     <build>
         <plugins>
